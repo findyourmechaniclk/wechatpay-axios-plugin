@@ -29,8 +29,8 @@ jobs:
           architecture: 'x64'
       - run: npm install
       - run: npm i fast-xml-parser@"~5.2" mocha@"~9.2" --no-progress
-        if: node-version == 12
+        if: matrix.node-version == 12
       - run: npm i mocha@v11 --no-progress
-        if: node-version == 26
+        if: matrix.node-version == 26
       - run: npm run lint
       - run: npm test
